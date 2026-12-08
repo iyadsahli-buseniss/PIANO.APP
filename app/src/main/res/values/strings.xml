@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Klavia</string>
+    <string name="studio_brand">KLAVIA</string>
+    <string name="studio_tagline">PRECISION MOTION PIANO</string>
+    <string name="mode_free_play">Free Play</string>
+    <string name="mode_guided">Guided</string>
+    <string name="mode_loop">Loop Take</string>
+    <string name="visual_cascade">Cascade</string>
+    <string name="visual_aurora">Aurora</string>
+    <string name="visual_spectrum">Spectrum</string>
+    <string name="repertoire_title">Studio Repertoire</string>
+    <string name="sound_rack_title">Sound Engine &amp; Motion</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_record">Record take</string>
+    <string name="cd_metronome">Toggle metronome</string>
+    <string name="cd_sustain">Toggle sustain pedal</string>
+    <string name="cd_octave_down">Octave down</string>
+    <string name="cd_octave_up">Octave up</string>
+    <string name="cd_repertoire">Open repertoire library</string>
+    <string name="cd_sound_rack">Open sound engine and studio rack</string>
+    <string name="cd_close_sheet">Close panel</string>
+    <string name="cd_studio_backdrop">Studio lighting atmosphere</string>
+    <string name="cd_grand_acoustic">Grand piano copper strings and brass dampers</string>
+</resources>

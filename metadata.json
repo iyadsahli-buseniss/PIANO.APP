@@ -1,0 +1,6 @@
+{
+  "name": "Klavia",
+  "description": "Studio-grade piano instrument with real-time polyphonic synthesis, reactive motion graphics, guided falling-note repertoire, and live session looping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
